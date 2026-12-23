@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <defs>
+    <linearGradient id="p2bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0fdfa"/>
+      <stop offset="100%" stop-color="#ccfbf1"/>
+    </linearGradient>
+    <linearGradient id="p2hero" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#115e59"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#p2bg)"/>
+  <rect x="56" y="38" width="528" height="284" rx="14" fill="#ffffff" stroke="#99f6e4" stroke-width="2"/>
+  <path d="M56 52 Q56 38 70 38 H570 Q584 38 584 52 V168 H56 Z" fill="url(#p2hero)"/>
+  <rect x="92" y="60" width="68" height="10" rx="5" fill="#99f6e4"/>
+  <rect x="420" y="60" width="38" height="8" rx="4" fill="#ffffff" fill-opacity="0.7"/>
+  <rect x="468" y="60" width="38" height="8" rx="4" fill="#ffffff" fill-opacity="0.7"/>
+  <rect x="516" y="60" width="32" height="8" rx="4" fill="#5eead4"/>
+  <rect x="190" y="92" width="260" height="18" rx="5" fill="#ffffff"/>
+  <rect x="150" y="118" width="340" height="9" rx="4" fill="#99f6e4"/>
+  <rect x="256" y="138" width="128" height="22" rx="11" fill="#ffffff"/>
+  <text x="320" y="153" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" text-anchor="middle" fill="#0f766e">EXPLORE MORE</text>
+  <rect x="88" y="198" width="144" height="98" rx="10" fill="#f0fdfa" stroke="#99f6e4"/>
+  <circle cx="160" cy="226" r="16" fill="#0d9488"/>
+  <rect x="116" y="254" width="88" height="8" rx="4" fill="#115e59"/>
+  <rect x="108" y="270" width="104" height="6" rx="3" fill="#5eead4"/>
+  <rect x="248" y="198" width="144" height="98" rx="10" fill="#f0fdfa" stroke="#99f6e4"/>
+  <circle cx="320" cy="226" r="16" fill="#0f766e"/>
+  <rect x="276" y="254" width="88" height="8" rx="4" fill="#115e59"/>
+  <rect x="268" y="270" width="104" height="6" rx="3" fill="#5eead4"/>
+  <rect x="408" y="198" width="144" height="98" rx="10" fill="#f0fdfa" stroke="#99f6e4"/>
+  <circle cx="480" cy="226" r="16" fill="#14b8a6"/>
+  <rect x="436" y="254" width="88" height="8" rx="4" fill="#115e59"/>
+  <rect x="428" y="270" width="104" height="6" rx="3" fill="#5eead4"/>
+</svg>
