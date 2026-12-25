@@ -4,59 +4,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Swapnil | Web Developer Portfolio</title>
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    body { font-family: "Segoe UI", system-ui, Arial, sans-serif; color: #1e293b; background: #f1f5f9; line-height: 1.6; }
-    header { background: linear-gradient(135deg, #0b1220 0%, #172554 58%, #1d4ed8 100%); color: #fff; padding: 34px 20px 26px; text-align: center; }
-    .brand { font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase; color: #93c5fd; font-weight: 700; margin-bottom: 6px; }
-    header h1 { font-size: 2.35rem; font-weight: 800; letter-spacing: -0.03em; }
-    header p.subtitle { color: #cbd5e1; font-size: 1.02rem; max-width: 560px; margin: 6px auto 18px; }
-    nav { display: inline-flex; justify-content: center; gap: 6px; flex-wrap: wrap; background: rgba(255, 255, 255, 0.08); padding: 6px 10px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.14); }
-    nav a { color: #f1f5f9; text-decoration: none; font-size: 0.9rem; font-weight: 600; padding: 6px 14px; border-radius: 999px; transition: background 0.2s; }
-    nav a:hover { background: rgba(255, 255, 255, 0.18); color: #fff; }
-    main { max-width: 1000px; margin: 26px auto; padding: 0 20px; display: grid; gap: 20px; }
-    section { background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 26px 28px; box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05); }
-    section h2 { font-size: 1.32rem; color: #0f172a; margin-bottom: 14px; display: flex; align-items: center; gap: 10px; }
-    section h2::before { content: ""; width: 5px; height: 22px; background: linear-gradient(180deg, #2563eb, #0ea5e9); border-radius: 4px; display: inline-block; }
-    .about-grid { display: flex; align-items: center; gap: 24px; flex-wrap: wrap; }
-    .about-grid img { width: 112px; height: 112px; border-radius: 50%; border: 3px solid #dbeafe; box-shadow: 0 6px 18px rgba(37, 99, 235, 0.18); flex-shrink: 0; }
-    .about-text { flex: 1; min-width: 240px; }
-    .about-text p { color: #334155; font-size: 0.97rem; margin-bottom: 10px; }
-    .highlights { display: flex; flex-wrap: wrap; gap: 10px; font-size: 0.84rem; color: #475569; }
-    .highlights span { background: #f8fafc; border: 1px solid #e2e8f0; padding: 4px 12px; border-radius: 8px; }
-    .skills-list { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; }
-    .skills-list li { background: #eff6ff; color: #1e40af; border: 1px solid #bfdbfe; padding: 8px 15px; border-radius: 999px; font-size: 0.88rem; font-weight: 600; }
-    .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
-    .card { border: 1px solid #e2e8f0; border-radius: 12px; overflow: hidden; background: #fff; display: flex; flex-direction: column; transition: transform 0.2s, box-shadow 0.2s; }
-    .card:hover { transform: translateY(-2px); box-shadow: 0 10px 22px rgba(15, 23, 42, 0.08); }
-    .card img { width: 100%; height: 150px; object-fit: cover; display: block; border-bottom: 1px solid #e2e8f0; }
-    .card-body { padding: 16px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
-    .tag { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #2563eb; background: #eff6ff; width: fit-content; padding: 3px 9px; border-radius: 999px; }
-    .card h3 { font-size: 1.04rem; color: #0f172a; margin-top: 2px; }
-    .card p { font-size: 0.87rem; color: #475569; flex: 1; }
-    .card a { color: #1d4ed8; text-decoration: none; font-weight: 600; font-size: 0.86rem; margin-top: 6px; }
-    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-    .field { display: flex; flex-direction: column; gap: 5px; }
-    .field.full { grid-column: 1 / -1; }
-    label { font-size: 0.86rem; font-weight: 600; color: #334155; }
-    input, textarea { width: 100%; padding: 10px 13px; border: 1px solid #cbd5e1; border-radius: 9px; font: inherit; font-size: 0.92rem; background: #f8fafc; }
-    input:focus, textarea:focus { outline: 2px solid #93c5fd; border-color: #2563eb; background: #fff; }
-    textarea { min-height: 82px; resize: vertical; }
-    button { width: fit-content; background: linear-gradient(135deg, #2563eb, #1d4ed8); color: #fff; border: none; border-radius: 9px; padding: 10px 24px; font-weight: 600; font-size: 0.92rem; cursor: pointer; }
-    button:hover { filter: brightness(1.06); }
-    footer { text-align: center; background: #0f172a; color: #94a3b8; font-size: 0.84rem; padding: 20px; margin-top: 26px; }
-    footer strong { color: #f1f5f9; }
-    footer a { color: #7dd3fc; text-decoration: none; }
-    @media (max-width: 640px) { .form-grid { grid-template-columns: 1fr; } }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
+  <header class="site-header">
     <div class="brand">Web Development Portfolio</div>
     <h1>Swapnil</h1>
-    <p class="subtitle">Front-End Learner &amp; Web Development Winter Intern crafting clean, accessible, and responsive web experiences.</p>
-    <nav aria-label="Main navigation">
+    <p class="subtitle">Front-End Learner &amp; Web Development Winter Intern crafting clean, accessible, and mobile-friendly web experiences.</p>
+    <nav class="site-nav" aria-label="Main navigation">
       <a href="#about">About</a>
       <a href="#skills">Skills</a>
       <a href="#projects">Projects</a>
@@ -64,36 +22,36 @@
     </nav>
   </header>
 
-  <main>
-    <section id="about">
+  <main class="container">
+    <section id="about" class="panel">
       <h2>About Me</h2>
       <div class="about-grid">
         <img src="images/profile.svg" alt="Stylized monogram avatar featuring the letter S representing Swapnil">
         <div class="about-text">
-          <p>Hi, I&rsquo;m <strong>Swapnil</strong>, a <strong>Web Development Winter Intern</strong> focused on building well-structured, user-friendly websites. This Week 1 portfolio applies semantic HTML5 landmarks, clean attributes, accessible images with descriptive alt text, and a modern responsive layout.</p>
+          <p>Hi, I&rsquo;m <strong>Swapnil</strong>, a <strong>Web Development Winter Intern</strong> focused on building well-structured, responsive websites. In Week 2, this portfolio adds an external stylesheet with a custom colour palette, Google Font typography, CSS Grid and Flexbox layouts, interactive hover effects, and mobile breakpoints.</p>
           <div class="highlights">
             <span><strong>Track:</strong> Web Development</span>
-            <span><strong>Focus:</strong> Semantic HTML5 &amp; CSS3</span>
-            <span><strong>Status:</strong> Week 1 Submission</span>
+            <span><strong>Styling:</strong> External CSS3</span>
+            <span><strong>Status:</strong> Week 2 Submission</span>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="skills">
+    <section id="skills" class="panel">
       <h2>Skills &amp; Tools</h2>
       <ul class="skills-list">
         <li>HTML5 &amp; Semantic Markup</li>
-        <li>CSS3 &amp; Flexbox / Grid</li>
-        <li>Responsive Web Design</li>
+        <li>CSS3 &amp; Custom Variables</li>
+        <li>Flexbox &amp; CSS Grid</li>
+        <li>Responsive Media Queries</li>
         <li>Web Accessibility (alt, labels)</li>
-        <li>JavaScript Basics</li>
-        <li>VS Code Workflow</li>
-        <li>Git &amp; GitHub</li>
+        <li>Google Fonts &amp; Typography</li>
+        <li>VS Code &amp; GitHub</li>
       </ul>
     </section>
 
-    <section id="projects">
+    <section id="projects" class="panel">
       <h2>Featured Projects</h2>
       <div class="projects-grid">
         <article class="card">
@@ -101,8 +59,8 @@
           <div class="card-body">
             <span class="tag">HTML5 &amp; CSS3</span>
             <h3>Personal Portfolio Page</h3>
-            <p>Multi-section portfolio featuring semantic landmarks, skills pills, and a clean contact form.</p>
-            <a href="#about">View Section &rarr;</a>
+            <p>Multi-section portfolio featuring semantic landmarks, external CSS theming, and a responsive contact form.</p>
+            <a href="#about" class="card-link">View Section &rarr;</a>
           </div>
         </article>
         <article class="card">
@@ -110,8 +68,8 @@
           <div class="card-body">
             <span class="tag">UI Layout</span>
             <h3>Responsive Landing Page</h3>
-            <p>Structured hero header and three-column feature layout adapted for desktop and mobile views.</p>
-            <a href="#skills">Explore Skills &rarr;</a>
+            <p>Structured hero header and three-column CSS Grid layout that stacks cleanly on mobile screens.</p>
+            <a href="#skills" class="card-link">Explore Skills &rarr;</a>
           </div>
         </article>
         <article class="card">
@@ -120,15 +78,15 @@
             <span class="tag">Productivity</span>
             <h3>Internship Task Tracker</h3>
             <p>Clean checklist design with progress indicator for organizing weekly internship milestones.</p>
-            <a href="#contact">Get in Touch &rarr;</a>
+            <a href="#contact" class="card-link">Get in Touch &rarr;</a>
           </div>
         </article>
       </div>
     </section>
 
-    <section id="contact">
+    <section id="contact" class="panel">
       <h2>Contact Me</h2>
-      <form action="#" method="post">
+      <form action="#" method="post" class="contact-form">
         <div class="form-grid">
           <div class="field">
             <label for="name">Name</label>
@@ -143,16 +101,16 @@
             <textarea id="message" name="message" placeholder="Write your message here..." required></textarea>
           </div>
           <div class="field full">
-            <button type="submit">Send Message</button>
+            <button type="submit" class="btn-primary">Send Message</button>
           </div>
         </div>
       </form>
     </section>
   </main>
 
-  <footer>
-    <p>&copy; 2026 <strong>Swapnil</strong> &bull; Web Development Winter Internship (Week 1)</p>
-    <p>Reference: <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Basic_syntax" target="_blank" rel="noopener noreferrer">MDN Web Docs &mdash; Basic HTML Syntax</a></p>
+  <footer class="site-footer">
+    <p>&copy; 2026 <strong>Swapnil</strong> &bull; Web Development Winter Internship (Week 2)</p>
+    <p>Font: <a href="https://fonts.google.com/specimen/Plus+Jakarta+Sans" target="_blank" rel="noopener noreferrer">Plus Jakarta Sans</a> &bull; Reference: <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics" target="_blank" rel="noopener noreferrer">MDN CSS Basics</a></p>
   </footer>
 </body>
 </html>
