@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <defs>
+    <linearGradient id="p3bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eef2ff"/>
+      <stop offset="100%" stop-color="#e0e7ff"/>
+    </linearGradient>
+    <linearGradient id="p3hdr" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3730a3"/>
+      <stop offset="100%" stop-color="#4f46e5"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#p3bg)"/>
+  <rect x="116" y="34" width="408" height="292" rx="14" fill="#ffffff" stroke="#c7d2fe" stroke-width="2"/>
+  <path d="M116 48 Q116 34 130 34 H510 Q524 34 524 48 V92 H116 Z" fill="url(#p3hdr)"/>
+  <text x="148" y="70" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Internship Task Tracker</text>
+  <rect x="430" y="54" width="68" height="22" rx="11" fill="#ffffff" fill-opacity="0.22"/>
+  <text x="464" y="69" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" text-anchor="middle" fill="#ffffff">3 / 4 Done</text>
+  <rect x="144" y="112" width="352" height="44" rx="9" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="160" y="123" width="22" height="22" rx="6" fill="#4f46e5"/>
+  <path d="M165 134 L170 139 L178 129" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="196" y="126" width="196" height="8" rx="4" fill="#1e1b4b"/>
+  <rect x="196" y="140" width="120" height="6" rx="3" fill="#94a3b8"/>
+  <rect x="144" y="168" width="352" height="44" rx="9" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="160" y="179" width="22" height="22" rx="6" fill="#4f46e5"/>
+  <path d="M165 190 L170 195 L178 185" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="196" y="182" width="220" height="8" rx="4" fill="#1e1b4b"/>
+  <rect x="196" y="196" width="144" height="6" rx="3" fill="#94a3b8"/>
+  <rect x="144" y="224" width="352" height="44" rx="9" fill="#ffffff" stroke="#a5b4fc" stroke-width="1.5"/>
+  <rect x="160" y="235" width="22" height="22" rx="6" fill="#ffffff" stroke="#4f46e5" stroke-width="2"/>
+  <rect x="196" y="238" width="174" height="8" rx="4" fill="#4338ca"/>
+  <rect x="196" y="252" width="108" height="6" rx="3" fill="#a5b4fc"/>
+  <rect x="144" y="286" width="352" height="16" rx="8" fill="#e0e7ff"/>
+  <rect x="144" y="286" width="264" height="16" rx="8" fill="#4f46e5"/>
+</svg>

@@ -3,41 +3,35 @@
 **Author:** Swapnil  
 **Internship Period:** 16-Dec-2026 to 13-Jan-2027  
 
-## Completed Tasks
+This repository contains my weekly internship tasks organized folder-wise.
 
-- **Week 1 — Build the Page Structure:** Semantic HTML5 portfolio (`index.html`, 28 distinct HTML tags, 4 SVG images with descriptive `alt` text). Report: `Swapnil_Week1_WebDev_Report.docx`
-- **Week 2 — Style It with CSS:** External stylesheet (`style.css`) with custom colour scheme (`:root` variables), **Plus Jakarta Sans** Google Font, Flexbox & CSS Grid layouts, hover effects on buttons and links, responsive media queries, and mobile testing on **375 px** and **412 px** phone screens. Reports: `Swapnil_Week2_WebDev_Report.docx` & `Swapnil_Week2_WebDev_Report.pdf`
+## Weekly Folders
 
-## Previews (Week 2)
+| Week | Task | Folder | Reports |
+| :--- | :--- | :--- | :--- |
+| **Week 1** | Build the Page Structure (Semantic HTML5 Portfolio) | [Week-1/](Week-1/) | [DOCX](Week-1/Swapnil_Week1_WebDev_Report.docx) &bull; [PDF](Week-1/Swapnil_Week1_WebDev_Report.pdf) |
+| **Week 2** | Style It with CSS (External Stylesheet, Grid/Flexbox & Mobile Views) | [Week-2/](Week-2/) | [DOCX](Week-2/Swapnil_Week2_WebDev_Report.docx) &bull; [PDF](Week-2/Swapnil_Week2_WebDev_Report.pdf) |
 
-### Desktop View (`1280 px` Laptop — 3 Project Cards Side by Side)
-![Desktop Screenshot](screenshots/desktop_1280.png)
-
-### Mobile Views (`375 px` & `412 px` Phones — Project Cards Stacked)
-![Mobile Screenshots](screenshots/mobile_375_and_412.png)
-
-## Project Structure
+## Repository Structure
 
 ```text
-├── index.html                           # Semantic HTML5 portfolio (linked to style.css & Google Fonts)
-├── style.css                            # External CSS3 stylesheet (palette, Grid/Flexbox, media queries)
-├── images/                              # Vector SVG illustrations (with alt text)
-│   ├── profile.svg
-│   ├── project-portfolio.svg
-│   ├── project-landing.svg
-│   └── project-tasks.svg
-├── screenshots/
-│   ├── desktop_1280.png                 # Laptop view screenshot
-│   └── mobile_375_and_412.png           # Side-by-side 375px & 412px mobile views
-├── portfolio_screenshot.png             # Week 1 screenshot
-├── Swapnil_Week1_WebDev_Report.docx     # Week 1 Word report
-├── Swapnil_Week2_WebDev_Report.docx     # Week 2 Word report (hyperlinked)
-├── Swapnil_Week2_WebDev_Report.pdf      # Week 2 PDF report (3 pages, hyperlinked)
-└── README.md
+Web-Development-Winter-Internship/
+├── README.md
+├── Week-1/
+│   ├── README.md
+│   ├── index.html
+│   ├── images/
+│   ├── portfolio_screenshot.png
+│   ├── Swapnil_Week1_WebDev_Report.docx
+│   └── Swapnil_Week1_WebDev_Report.pdf
+└── Week-2/
+    ├── README.md
+    ├── index.html
+    ├── style.css
+    ├── images/
+    ├── screenshots/
+    │   ├── desktop_1280.png
+    │   └── mobile_375_and_412.png
+    ├── Swapnil_Week2_WebDev_Report.docx
+    └── Swapnil_Week2_WebDev_Report.pdf
 ```
-
-## How to Run Locally
-
-1. Clone or download this repository.
-2. Open the folder in VS Code.
-3. Open `index.html` in a browser (use Chrome DevTools `Ctrl+Shift+M` to toggle mobile viewports).
