@@ -1,40 +1,43 @@
-# Web Development Winter Internship — Week 1
+# Web Development Winter Internship
 
 **Author:** Swapnil  
-**Task:** Week 1 — Build the Page Structure  
 **Internship Period:** 16-Dec-2026 to 13-Jan-2027  
 
-## Overview
+## Completed Tasks
 
-A clean, responsive, multi-section personal portfolio web page built with semantic **HTML5** and embedded **CSS3** in Visual Studio Code.
+- **Week 1 — Build the Page Structure:** Semantic HTML5 portfolio (`index.html`, 28 distinct HTML tags, 4 SVG images with descriptive `alt` text). Report: `Swapnil_Week1_WebDev_Report.docx`
+- **Week 2 — Style It with CSS:** External stylesheet (`style.css`) with custom colour scheme (`:root` variables), **Plus Jakarta Sans** Google Font, Flexbox & CSS Grid layouts, hover effects on buttons and links, responsive media queries, and mobile testing on **375 px** and **412 px** phone screens. Reports: `Swapnil_Week2_WebDev_Report.docx` & `Swapnil_Week2_WebDev_Report.pdf`
 
-## Preview
+## Previews (Week 2)
 
-![Portfolio Screenshot](portfolio_screenshot.png)
+### Desktop View (`1280 px` Laptop — 3 Project Cards Side by Side)
+![Desktop Screenshot](screenshots/desktop_1280.png)
 
-## Objectives Completed
-
-- **Environment & Reference:** Built in [Visual Studio Code](https://code.visualstudio.com/) following the [MDN Web Docs — Basic HTML Syntax](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Basic_syntax) guide.
-- **Page Structure:** `index.html` includes a `<header>`, `<nav>` menu, About section, Skills list (`<ul>`), Projects section with 3 cards (`<article>`), Contact `<form>` (Name, Email, Message), and `<footer>`.
-- **HTML Tags & Accessibility:** Uses **28 distinct HTML tags** (minimum required: 10), and every `<img>` includes descriptive `alt` text.
-- **Report Document:** Includes a clean, 3-page Word report (`Swapnil_Week1_WebDev_Report.docx`) with the ~100-word concept explanation, MDN link, complete HTML code, and browser screenshot.
+### Mobile Views (`375 px` & `412 px` Phones — Project Cards Stacked)
+![Mobile Screenshots](screenshots/mobile_375_and_412.png)
 
 ## Project Structure
 
 ```text
-├── index.html                           # Main HTML5 portfolio page
-├── images/
-│   ├── profile.svg                      # Swapnil's monogram avatar
-│   ├── project-portfolio.svg            # Project 1 mockup
-│   ├── project-landing.svg              # Project 2 mockup
-│   └── project-tasks.svg                # Project 3 mockup
-├── portfolio_screenshot.png             # Full-page browser screenshot
-├── Swapnil_Week1_WebDev_Report.docx     # 3-page Word submission report
+├── index.html                           # Semantic HTML5 portfolio (linked to style.css & Google Fonts)
+├── style.css                            # External CSS3 stylesheet (palette, Grid/Flexbox, media queries)
+├── images/                              # Vector SVG illustrations (with alt text)
+│   ├── profile.svg
+│   ├── project-portfolio.svg
+│   ├── project-landing.svg
+│   └── project-tasks.svg
+├── screenshots/
+│   ├── desktop_1280.png                 # Laptop view screenshot
+│   └── mobile_375_and_412.png           # Side-by-side 375px & 412px mobile views
+├── portfolio_screenshot.png             # Week 1 screenshot
+├── Swapnil_Week1_WebDev_Report.docx     # Week 1 Word report
+├── Swapnil_Week2_WebDev_Report.docx     # Week 2 Word report (hyperlinked)
+├── Swapnil_Week2_WebDev_Report.pdf      # Week 2 PDF report (3 pages, hyperlinked)
 └── README.md
 ```
 
-## How to View Locally
+## How to Run Locally
 
 1. Clone or download this repository.
 2. Open the folder in VS Code.
-3. Open `index.html` in any web browser (or via the Live Server extension).
+3. Open `index.html` in a browser (use Chrome DevTools `Ctrl+Shift+M` to toggle mobile viewports).
