@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="avBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e40af"/>
+      <stop offset="55%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+    <linearGradient id="avRing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#bae6fd" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0.4"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="120" fill="url(#avBg)"/>
+  <circle cx="120" cy="120" r="106" fill="none" stroke="url(#avRing)" stroke-width="3"/>
+  <circle cx="120" cy="120" r="92" fill="#0f172a" fill-opacity="0.18"/>
+  <text x="120" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="108" font-weight="700" text-anchor="middle" fill="#ffffff" letter-spacing="-2">S</text>
+  <rect x="148" y="42" width="54" height="30" rx="15" fill="#0f172a" stroke="#bae6fd" stroke-width="2"/>
+  <text x="175" y="62" font-family="Consolas, monospace" font-size="13" font-weight="700" text-anchor="middle" fill="#7dd3fc">&lt;/&gt;</text>
+</svg>

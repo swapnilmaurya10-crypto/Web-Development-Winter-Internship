@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Swapnil | Interactive Web Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-top">
+      <div class="brand">Web Development Portfolio</div>
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-pressed="false" aria-label="Toggle dark mode">
+        <span class="theme-icon" aria-hidden="true">&#9790;</span>
+        <span class="theme-label">Dark Mode</span>
+      </button>
+    </div>
+    <h1>Swapnil</h1>
+    <p class="subtitle">Front-End Learner &amp; Web Development Winter Intern crafting clean, accessible, and interactive web experiences.</p>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="about" class="panel">
+      <h2>About Me</h2>
+      <div class="about-grid">
+        <img src="images/profile.svg" alt="Stylized monogram avatar featuring the letter S representing Swapnil">
+        <div class="about-text">
+          <p>Hi, I&rsquo;m <strong>Swapnil</strong>, a <strong>Web Development Winter Intern</strong> focused on building well-structured, interactive websites. In Week 3, this portfolio adds JavaScript features including a Dark/Light mode toggle, custom contact form email validation, and a smooth Back to Top button that appears while scrolling.</p>
+          <div class="highlights">
+            <span><strong>Track:</strong> Web Development</span>
+            <span><strong>Interactive:</strong> Vanilla JS</span>
+            <span><strong>Status:</strong> Week 3 Submission</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="panel">
+      <h2>Skills &amp; Tools</h2>
+      <ul class="skills-list">
+        <li>HTML5 &amp; Semantic Markup</li>
+        <li>CSS3 &amp; Custom Variables</li>
+        <li>Flexbox &amp; CSS Grid</li>
+        <li>JavaScript (DOM &amp; Events)</li>
+        <li>Form Validation</li>
+        <li>Responsive Design</li>
+        <li>VS Code &amp; GitHub</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="panel">
+      <h2>Featured Projects</h2>
+      <div class="projects-grid">
+        <article class="card">
+          <img src="images/project-portfolio.svg" alt="Browser preview mockup showing Swapnil's personal portfolio website layout">
+          <div class="card-body">
+            <span class="tag">HTML5 &amp; CSS3</span>
+            <h3>Personal Portfolio Page</h3>
+            <p>Multi-section portfolio featuring semantic landmarks, dark/light theming, and custom form validation.</p>
+            <a href="#about" class="card-link">View Section &rarr;</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/project-landing.svg" alt="Mockup preview of a teal responsive product landing page with hero banner and feature cards">
+          <div class="card-body">
+            <span class="tag">UI Layout</span>
+            <h3>Responsive Landing Page</h3>
+            <p>Structured hero header and three-column CSS Grid layout that stacks cleanly on mobile screens.</p>
+            <a href="#skills" class="card-link">Explore Skills &rarr;</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/project-tasks.svg" alt="Checklist interface mockup representing an internship task tracker application">
+          <div class="card-body">
+            <span class="tag">JavaScript</span>
+            <h3>Internship Task Tracker</h3>
+            <p>Interactive checklist design with progress tracking for organizing weekly internship milestones.</p>
+            <a href="#contact" class="card-link">Get in Touch &rarr;</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="panel">
+      <h2>Contact Me</h2>
+      <form id="contact-form" action="#" method="post" class="contact-form" novalidate>
+        <div class="form-grid">
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your full name">
+            <span class="error-msg" id="name-error" role="alert"></span>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com">
+            <span class="error-msg" id="email-error" role="alert"></span>
+          </div>
+          <div class="field full">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Write your message here..."></textarea>
+            <span class="error-msg" id="message-error" role="alert"></span>
+          </div>
+          <div class="field full form-actions">
+            <button type="submit" class="btn-primary">Send Message</button>
+            <span class="form-status" id="form-status" role="status"></span>
+          </div>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 <strong>Swapnil</strong> &bull; Web Development Winter Internship (Week 3)</p>
+    <p>Reference: <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting" target="_blank" rel="noopener noreferrer">MDN JavaScript First Steps</a></p>
+  </footer>
+
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top">&#8593; Top</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
